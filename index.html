@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="uk">
+    <head>
+        <title>Практична №13</title>
+        <meta charset="UTF-8" />
+        <link rel="stylesheet" href="style.css" />
+    </head>
+
+    <body style="font-size: 20pt">
+        <span>
+            <iframe
+                width="800px"
+                height="800px"
+                src="https://en.wikipedia.org/wiki/Japan_Cup"
+            ></iframe>
+            <iframe
+                width="800px"
+                height="800px"
+                src="https://en.wikipedia.org/wiki/Oguri_Cap"
+            ></iframe>
+        </span>
+
+        <figure>
+            <figcaption>
+                The Bowerbird's Grand Performance! | Life Story | BBC Earth
+            </figcaption>
+            <video
+                width="1600px"
+                height="800px"
+                itemtype="video/webm"
+                autoplay
+                loop
+                controls
+                src="birdvideo.mp4"
+            ></video>
+        </figure>
+        <figure>
+            <figcaption>Franz Liszt - Liebestraum - Love Dream</figcaption>
+            <audio controls itemtype="audio/mp3" src="Liszt.mp3"></audio>
+        </figure>
+        <map name="parrot">
+            <area
+                target="_blank"
+                alt="parrot"
+                title="parrot"
+                href="https://www.bbcearth.com/factfiles/animals/birds/parrot"
+                coords="800,500,250"
+                shape="circle"
+            />
+        </map>
+
+        <figure>
+            <figcaption>Parrot info</figcaption>
+            <img
+                usemap="#parrot"
+                alt="parrot"
+                height="1000"
+                width="1600"
+                src="parrot.jpg"
+            />
+        </figure>
+        <canvas id="myCanvas" width="1000" height="400"></canvas>
+        <script src="script.js"></script>
+    </body>
+</html>
